@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">SmileyReward</string>
+    <string name="greeting_format">Bonjour, %s</string>
+    <string name="level_format">Niveau %d</string>
+    <string name="pro_status">PRO</string>
+    <string name="balance_label">Solde actuel</string>
+    <string name="coins_unit">COINS</string>
+    <string name="withdraw_action">Retirer</string>
+    <string name="withdraw_min_note">Minimum : 10 000 pièces</string>
+    <string name="withdraw_rate">1 000 pièces = 1 €</string>
+    <string name="withdrawal_processing_note">Les demandes de retrait sont traitées manuellement dans un délai maximum de 72 heures.</string>
+    <string name="xp_format">XP: %1$d / %2$d</string>
+    <string name="daily_checkin">Check-in Quotidien</string>
+    <string name="history">Historique</string>
+    <string name="missions_title">Missions et Défis</string>
+    <string name="ad_mission">Regarder 5 publicités (%1$d / 10)</string>
+    <string name="referral_mission">Parrainage amis</string>
+    <string name="partner_mission">Offres partenaires</string>
+    <string name="progress_format">%d / %d</string>
+    <string name="claim_reward">Réclamer</string>
+    <string name="in_progress">En cours</string>
+    <string name="completed">Terminé</string>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_offers">Offres</string>
+    <string name="nav_leaderboard">Classement</string>
+    <string name="nav_profile">Profil</string>
+</resources>
